@@ -1,0 +1,1 @@
+Welcome to the x32-scripts wiki!
